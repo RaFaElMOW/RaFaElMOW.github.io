@@ -1,4 +1,4 @@
 {
   "$comment": "Lido pelo jogo ao abrir (config/updates.json › remoteUrl). minVersionCode: versões instaladas com version/code menor são obrigadas a atualizar para jogar. 0 = nenhuma atualização obrigatória. Suba o número só depois que a versão nova já estiver disponível na Play Store.",
-  "android": { "minVersionCode": 5 }
+  "android": { "minVersionCode": 4 }
 }
